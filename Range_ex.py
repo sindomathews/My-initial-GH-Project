@@ -14,3 +14,4 @@ print(words[2])
 print(Sec_quote[9])
 #First_range[3] = 100
 print(First_range[3])
+print(First_range[5])
