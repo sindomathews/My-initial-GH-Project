@@ -6,9 +6,11 @@ iter1=5
 print(iter1)
 for iter1 in First_range:
     print(iter1)
-    print(First_range)
+    #print(First_range)
 print(First_range[5])
 words = Sec_quote.split()
 print(words)
 print(words[2])
 print(Sec_quote[9])
+#First_range[3] = 100
+print(First_range[3])
